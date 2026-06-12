@@ -4,15 +4,65 @@
     <meta charset="UTF-8">
     <title>My personal website</title>
     <style>
-        body { font-family: Arial; text-align: center; margin-top: 50px; }
-        img { width: 150px; border-radius: 50%; }
-        a { display: inline-block; margin: 20px; }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+        }
+        .team-container {
+            display: flex;
+            flex-wrap: wrap;          /* 小屏幕自动折行 */
+            justify-content: center;  /* 水平居中 */
+            gap: 40px;               /* 卡片之间的间距 */
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .member {
+            flex: 1 1 250px;         /* 基础宽度250px，可伸缩 */
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .member img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;       /* 保证图片不变形 */
+            margin-bottom: 16px;
+        }
+        .member h1 {
+            font-size: 1.5rem;
+            margin: 10px 0 5px;
+        }
+        .member p {
+            margin: 5px 0;
+            color: #555;
+        }
     </style>
 </head>
 <body>
-    <h1>Cuiyuxuan</h1>
-    <img src="images/my-photo.jpg" alt="我的照片">
-    <p>Student ID: 20242215</p>
-    <p>Welcome to my personal website!</p>
+    <div class="team-container">
+        <div class="member">
+            <img src="images/my-photo.jpg" alt="崔宇轩照片">
+            <h1>Cuiyuxuan</h1>
+            <p>Student ID: 20242215</p>
+            <p>rate:33.3%</p>
+        </div>
+        <div class="member">
+            <img src="images/2.jpg" alt="李富强照片">
+            <h1>Lifuqiang</h1>
+            <p>Student ID: 20242232</p>
+            <p>rate:33.3%</p>
+        </div>
+        <div class="member">
+            <img src="images/1.jpg" alt="杨元凯照片">
+            <h1>Yangyuankai</h1>
+            <p>Student ID: 20242215</p>
+            <p>rate:33.3%</p>
+        </div>
+    </div>
 </body>
 </html>
