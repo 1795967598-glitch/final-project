@@ -1,25 +1,14 @@
 # Final Project
-- **Name**：Cuiyuxuan
-- **ID**：20242215
-- **Photo**："images/my-photo.jpg"
 
-- **Name**：Lifuqiang
-- **ID**：20242232
-- **Photo**："images/2.jpg"
+## Team Members
 
-- **Name**：Yangyuankai
-- **ID**：20242219
-- **Photo**："images/1.jpg"
+| Name | Student ID | Photo | Contribution |
+|------|------------|-------|--------------|
+| Cuiyuxuan | 20242215 | ![Cuiyuxuan](images/my-photo.jpg) | 33.3% |
+| Lifuqiang | 20242232 | ![Lifuqiang](images/2.jpg) | 33.3% |
+| Yangyuankai | 20242219 | ![Yangyuankai](images/1.jpg) | 33.3% |
 
-## 应用 URL
+## Application URLs
 
-- personal website：`http://123.123.123.123:8080`
-- Todo 应用：`http://123.123.123.123:8081`
-
-## 组队信息（如果是单人则只写自己）
-
-| 姓名 | 贡献百分比 |
-|------|------------|
-| 张三 | 100%       |
-
-（若多人，按实际填写）
+- **Personal Website**: [http://54.147.56.107:8080](http://54.147.56.107:8080)
+- **Todo App**: [http://54.147.56.107:8081](http://54.147.56.107:8081)
