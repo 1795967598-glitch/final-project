@@ -1,0 +1,16 @@
+version: '3'
+
+services:
+  personal-site:
+    build: ./personal-site
+    container_name: my-personal-site
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+
+  todo-app:
+    build: ./todo-app
+    container_name: todo-app
+    ports:
+      - "8081:5000"
+    restart: unless-stopped
